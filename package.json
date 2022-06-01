@@ -33,8 +33,8 @@
   "scripts": {
     "client": "react-scripts start",
     "mock-server": "node ./mockServer/bin/server.js",
-    "start": "run-p client mock-server",
-    "build": "react-scripts build",
+    "start": "node init && run-p client mock-server",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
